@@ -408,6 +408,12 @@ html{overflow-x:clip}
   .vc3{order:-1}.vc1{order:-1}
 }
 
+ed-t{display:inline}
+.logo-pill{overflow:hidden}.logo-pill img{max-width:78%;max-height:72%;object-fit:contain}
+.vcx{grid-column:span 2}
+.vc video.ov-v{opacity:0;transition:opacity .3s}.vc.prev video.ov-v{opacity:1}
+html:not(.ed) :is(.tag,.float,.role,.kind,.gb,.chips span,.xkw span,.kw span):has(>ed-t:empty){display:none}
+
 /* scroll reveal: setiap jenis muncul dengan gaya berbeda */
 .js .rv{opacity:0;transition:opacity .9s cubic-bezier(.2,.8,.2,1),translate .9s cubic-bezier(.2,.8,.2,1),scale .9s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1),filter .9s,clip-path 1s cubic-bezier(.2,.8,.2,1),transform .3s,background .3s;transition-delay:var(--d,0s)}
 .js .rv-up{translate:0 56px}
@@ -432,7 +438,7 @@ html{overflow-x:clip}
 <body class="locked">
 
 <header class="top">
-  <a class="logo" href="#top">AININ</a>
+  <a class="logo" href="#top"><ed-t data-e="copy.logo">AININ</ed-t></a>
   <nav class="pillnav" aria-label="Sections">
     <a href="#about" data-spy="about">About</a>
     <a href="#experience" data-spy="experience">Experience</a>
@@ -451,10 +457,10 @@ html{overflow-x:clip}
   <div class="lens front" id="lensFront" aria-hidden="true"></div>
   <div class="lens-ring" id="lensRing" aria-hidden="true"><svg class="eye-svg" viewBox="0 0 460 260"><path d="M6 130Q230-50 454 130Q230 310 6 130Z" fill="none" stroke="#16161A" stroke-width="2.5"/><circle cx="230" cy="130" r="62" fill="none" stroke="#16161A" stroke-width="2" opacity=".55"/><circle cx="230" cy="130" r="22" fill="#16161A" opacity=".9"/><circle cx="244" cy="116" r="7" fill="#fff"/></svg><span><svg width="12" height="12" viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#fff"/></svg>you</span></div>
   <div class="welcome-card">
-    <span class="tag" style="background:var(--lime)">WELCOME</span>
-    <h1>Hi, I'm Ainin.</h1>
-    <p class="serif">Wanna see what I made?</p>
-    <p class="hint"><svg width="18" height="18" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg><span>Let your eyes follow the cursor. Three sweeps to enter.</span><span class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i></span></p>
+    <span class="tag" style="background:var(--lime)"><ed-t data-e="copy.wTag">WELCOME</ed-t></span>
+    <h1><ed-t data-e="copy.wTitle">Hi, I'm Ainin.</ed-t></h1>
+    <p class="serif"><ed-t data-e="copy.wSub">Wanna see what I made?</ed-t></p>
+    <p class="hint"><svg width="18" height="18" viewBox="0 0 14 14" aria-hidden="true"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg><span><ed-t data-e="copy.wHint">Let your eyes follow the cursor. Three sweeps to enter.</ed-t></span><span class="dots" id="dots" aria-hidden="true"><i></i><i></i><i></i></span></p>
     <div class="row">
       <a class="btn ink" href="#top" id="enterBtn">Enter ↓</a>
       <button class="btn" id="skipBtn" type="button">Skip intro</button>
@@ -463,60 +469,60 @@ html{overflow-x:clip}
 </section>
 
 <section class="hero" id="top" aria-label="Introduction">
-  <div class="hw hw-l"><span class="hi">Hi, I'm</span><span class="big">AININ</span></div>
-  <div class="hw hw-r"><span class="hi">Designing</span><span class="big">STORIES</span></div>
+  <div class="hw hw-l"><span class="hi"><ed-t data-e="copy.h1a">Hi, I'm</ed-t></span><span class="big"><ed-t data-e="copy.h1b">AININ</ed-t></span></div>
+  <div class="hw hw-r"><span class="hi"><ed-t data-e="copy.h2a">Designing</ed-t></span><span class="big"><ed-t data-e="copy.h2b">STORIES</ed-t></span></div>
   <svg class="orbit" viewBox="0 0 640 240" aria-hidden="true"><ellipse cx="320" cy="120" rx="300" ry="64" fill="none" stroke="#6F4FD1" stroke-width="2" transform="rotate(-8 320 120)"/></svg>
-  <span class="float f1"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#fff"/></svg>@ainin · UI/UX</span>
-  <span class="float f2"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg>@ainin · Branding</span>
-  <span class="float f3"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg>@ainin · Photography</span>
+  <span class="float f1"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#fff"/></svg><ed-t data-e="copy.float0">@ainin · UI/UX</ed-t></span>
+  <span class="float f2"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg><ed-t data-e="copy.float1">@ainin · Branding</ed-t></span>
+  <span class="float f3"><svg viewBox="0 0 14 14"><path d="M1 1l11 4-4.5 2L5 12z" fill="#16161A"/></svg><ed-t data-e="copy.float2">@ainin · Photography</ed-t></span>
   <div class="hero-photo" id="heroPhoto"></div>
   <div class="hero-panel">
     <div class="hp-left">
-      <span class="tag" style="background:#fff">Visual Communication Design · ITS</span>
-      <h2>Where craft meets <span class="serif">curiosity.</span></h2>
-      <p id="tIntro">I design interfaces, brands, and stories. [1–2 kalimat perkenalanmu: apa yang kamu buat dan untuk siapa.]</p>
+      <span class="tag" style="background:#fff"><ed-t data-e="copy.heroTag">Visual Communication Design · ITS</ed-t></span>
+      <h2><ed-t data-e="copy.heroT1">Where craft meets</ed-t> <span class="serif"><ed-t data-e="copy.heroT2">curiosity.</ed-t></span></h2>
+      <p><ed-t data-e="text.intro">I design interfaces, brands, and stories. [1–2 kalimat perkenalanmu: apa yang kamu buat dan untuk siapa.]</ed-t></p>
       <div class="row"><a class="btn ink" href="#about">Get to know me ↓</a><a class="btn" href="#cv" id="cvBtn">Download CV</a></div>
     </div>
     <div class="hp-gap"></div>
     <div class="hp-right">
-      <div class="proof gold" data-tilt data-cursor="tilt me"><span class="num">1st</span><span><b>Gold Medal · UI/UX</b><small>GEMASTIK XIX</small></span></div>
-      <div class="proof"><span class="ic" style="background:var(--lime)"></span><span><b>Bank Indonesia Scholar</b><small>GenBI ITS</small></span></div>
-      <div class="proof"><span class="ic" style="background:var(--violet);border-radius:10px"></span><span><b id="cnt">[N] projects · [N] works</b><small>UI/UX · Branding · Video · Photo</small></span></div>
+      <div class="proof gold" data-tilt data-cursor="tilt me"><span class="num"><ed-t data-e="copy.p1n">1st</ed-t></span><span><b><ed-t data-e="copy.p1a">Gold Medal · UI/UX</ed-t></b><small><ed-t data-e="copy.p1b">GEMASTIK XIX</ed-t></small></span></div>
+      <div class="proof"><span class="ic" style="background:var(--lime)"></span><span><b><ed-t data-e="copy.p2a">Bank Indonesia Scholar</ed-t></b><small><ed-t data-e="copy.p2b">GenBI ITS</ed-t></small></span></div>
+      <div class="proof"><span class="ic" style="background:var(--violet);border-radius:10px"></span><span><b id="cnt">[N] projects · [N] works</b><small><ed-t data-e="copy.p3b">UI/UX · Branding · Video · Photo</ed-t></small></span></div>
     </div>
   </div>
 </section>
 
 <section class="brands" aria-label="Brands and organizations">
-  <div class="brands-head"><b>Brands &amp; organizations I've worked with</b><span id="tBrands"></span></div>
+  <div class="brands-head"><b><ed-t data-e="copy.brandsT">Brands &amp; organizations I&#39;ve worked with</ed-t></b><span><ed-t data-e="text.brandsNote"></ed-t></span></div>
   <div class="marquee"><div class="track" id="brandTrack"></div></div>
 </section>
 
 <section class="sec" id="about">
-  <div class="sec-label"><span class="n">01</span><h2>About</h2></div>
+  <div class="sec-label"><span class="n">01</span><h2><ed-t data-e="copy.sAbout">About</ed-t></h2></div>
   <div>
-    <p class="statement" id="statement">Ainin <span class="chip" id="chipA"></span> is a <span class="hl">visual communicator</span> focused on <span class="mark circle">craft<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M8 22C6 8 40 2 62 5c26 4 38 14 30 24-8 10-44 12-68 8C8 34 4 28 8 20"/></svg></span> <span class="chip" id="chipB"></span> + <span class="mark under">curiosity<svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6C18 2 30 8 50 5s30-3 49 0"/></svg></span> <span class="chip" id="chipC"></span>
-      <span class="note n1" id="note1">gold medalist, UI/UX<svg viewBox="0 0 46 40" aria-hidden="true"><path pathLength="1" d="M4 4C20 0 38 10 42 34M42 34l-9-8M42 34l2-12"/></svg></span>
+    <p class="statement" id="statement"><ed-t data-e="copy.st1">Ainin</ed-t> <span class="chip" id="chipA"></span> <ed-t data-e="copy.st2">is a</ed-t> <span class="hl"><ed-t data-e="copy.st3">visual communicator</ed-t></span> <ed-t data-e="copy.st4">focused on</ed-t> <span class="mark circle"><ed-t data-e="copy.st5">craft</ed-t><svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M8 22C6 8 40 2 62 5c26 4 38 14 30 24-8 10-44 12-68 8C8 34 4 28 8 20"/></svg></span> <span class="chip" id="chipB"></span> <ed-t data-e="copy.st6">+</ed-t> <span class="mark under"><ed-t data-e="copy.st7">curiosity</ed-t><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M1 6C18 2 30 8 50 5s30-3 49 0"/></svg></span> <span class="chip" id="chipC"></span>
+      <span class="note n1" id="note1"><ed-t data-e="copy.stNote">gold medalist, UI/UX</ed-t><svg viewBox="0 0 46 40" aria-hidden="true"><path pathLength="1" d="M4 4C20 0 38 10 42 34M42 34l-9-8M42 34l2-12"/></svg></span>
     </p>
     <div class="facts">
-      <div><small>BASED IN</small><span id="tBased">Surabaya, Indonesia</span></div>
-      <div><small>STUDYING</small><span id="tStudy">Visual Communication Design, ITS</span></div>
-      <div><small>FOCUS</small><span id="tFocus">UI/UX · Branding · Graphic Design</span></div>
-      <div><small>OPEN TO</small><span id="tOpen">[Magang · Kolaborasi · Freelance]</span></div>
+      <div><small><ed-t data-e="copy.f0">BASED IN</ed-t></small><span><ed-t data-e="text.based">Surabaya, Indonesia</ed-t></span></div>
+      <div><small><ed-t data-e="copy.f1">STUDYING</ed-t></small><span><ed-t data-e="text.study">Visual Communication Design, ITS</ed-t></span></div>
+      <div><small><ed-t data-e="copy.f2">FOCUS</ed-t></small><span><ed-t data-e="text.focus">UI/UX · Branding · Graphic Design</ed-t></span></div>
+      <div><small><ed-t data-e="copy.f3">OPEN TO</ed-t></small><span><ed-t data-e="text.open">[Magang · Kolaborasi · Freelance]</ed-t></span></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="experience">
-  <div class="sec-label"><span class="n">02</span><h2>Experience</h2></div>
+  <div class="sec-label"><span class="n">02</span><h2><ed-t data-e="copy.sExp">Experience</ed-t></h2></div>
   <div><div class="xchips" id="xchips" role="group" aria-label="Filter experience"></div><div id="xpList"></div></div>
 </section>
 
 <section class="sec" id="achievements">
-  <div class="sec-label"><span class="n">03</span><h2>Achievements</h2></div>
+  <div class="sec-label"><span class="n">03</span><h2><ed-t data-e="copy.sAch">Achievements</ed-t></h2></div>
   <div class="ach">
     <div class="ach-main gold" data-tilt data-cursor="tilt me">
-      <div><div class="k">HIGHLIGHT · <span id="aYear">[TAHUN]</span></div><div class="big" id="aBig">1st Place</div><h3 id="aTitle">Gold Medal, UI/UX Design · GEMASTIK XIX</h3></div>
-      <div><p id="aDesc">[1–2 kalimat: apa yang dirancang, masalah yang dipecahkan, dan berapa tim yang berkompetisi.]</p><p style="margin-top:16px"><button class="btn ink sm" type="button" id="achCase">View the project →</button></p></div>
+      <div><div class="k"><ed-t data-e="copy.achK">HIGHLIGHT</ed-t> · <ed-t data-e="achievements.year">[TAHUN]</ed-t></div><div class="big"><ed-t data-e="achievements.big">1st Place</ed-t></div><h3><ed-t data-e="achievements.title">Gold Medal, UI/UX Design · GEMASTIK XIX</ed-t></h3></div>
+      <div><p><ed-t data-e="achievements.desc">[1–2 kalimat: apa yang dirancang, masalah yang dipecahkan, dan berapa tim yang berkompetisi.]</ed-t></p><p style="margin-top:16px"><button class="btn ink sm" type="button" id="achCase">View the project →</button></p></div>
     </div>
     <div class="ach-side" id="achSide">
       <div style="background:var(--lilac)"><i></i><span><b>Bank Indonesia Scholarship</b><small>GenBI ITS · [tahun]</small></span></div>
@@ -527,37 +533,38 @@ html{overflow-x:clip}
 </section>
 
 <section class="sec" id="skills">
-  <div class="sec-label"><span class="n">04</span><h2>Education &amp; Skills</h2></div>
+  <div class="sec-label"><span class="n">04</span><h2><ed-t data-e="copy.sSkill">Education &amp; Skills</ed-t></h2></div>
   <div class="skills">
-    <div class="card" style="background:var(--soft)"><span class="k">EDUCATION</span><div id="eduList"><h3>Institut Teknologi Sepuluh Nopember (ITS)</h3><p>Visual Communication Design</p><p style="color:var(--mute);font-size:14px">[2023 – Sekarang] · [IPK / fokus studi, opsional]</p></div></div>
-    <div class="card" style="background:var(--soft)"><span class="k">SKILLS &amp; TOOLS</span>
+    <div class="card" style="background:var(--soft)"><span class="k"><ed-t data-e="copy.kEdu">EDUCATION</ed-t></span><div id="eduList"><h3>Institut Teknologi Sepuluh Nopember (ITS)</h3><p>Visual Communication Design</p><p style="color:var(--mute);font-size:14px">[2023 – Sekarang] · [IPK / fokus studi, opsional]</p></div></div>
+    <div class="card" style="background:var(--soft)"><span class="k"><ed-t data-e="copy.kSkill">SKILLS &amp; TOOLS</ed-t></span>
       <div class="chips" id="skList"><span style="background:var(--lilac)">UI/UX Design</span><span style="background:var(--lilac)">Branding</span><span style="background:var(--lilac)">Graphic Design</span><span style="background:var(--lilac)">Social Media</span></div>
       <div class="chips" id="tlList"><span style="background:#fff">Figma</span><span style="background:#fff">[Tools Adobe]</span><span style="background:#fff">[Tools video]</span></div>
     </div>
     <div class="sbox" id="sbox" aria-label="Playground: drag and throw the stickers">
       <i class="h" style="left:-1px;top:-1px"></i><i class="h" style="right:-1px;top:-1px"></i><i class="h" style="left:-1px;bottom:-1px"></i><i class="h" style="right:-1px;bottom:-1px"></i>
-      <div class="cap"><span class="tag" style="background:var(--ink);color:#fff">@ainin</span><span>Things I'm made of. Go on, throw them around.</span></div>
+      <div class="cap"><span class="tag" style="background:var(--ink);color:#fff"><ed-t data-e="copy.sbTag">@ainin</ed-t></span><span><ed-t data-e="copy.sbCap">Things I&#39;m made of. Go on, throw them around.</ed-t></span></div>
       <button class="btn sm shake" type="button" id="shake">Shake it</button>
     </div>
+    <div class="chips" id="stkEdit" hidden></div>
   </div>
 </section>
 
 <section class="proj" id="projects" aria-label="Projects">
-  <span class="tag">Okay, now the good part</span>
-  <h2>See what I've <span class="serif">made.</span></h2>
+  <span class="tag"><ed-t data-e="copy.prTag">Okay, now the good part</ed-t></span>
+  <h2><ed-t data-e="copy.pr1">See what I've</ed-t> <span class="serif"><ed-t data-e="copy.pr2">made.</ed-t></span></h2>
   <div class="cf" id="cf" data-cursor="drag" role="group" aria-label="Project carousel"></div>
   <div class="cf-info">
     <button class="round" id="cfPrev" type="button" aria-label="Previous project">←</button>
     <div class="meta"><b id="cfTitle"></b><small id="cfSub"></small></div>
     <button class="round" id="cfNext" type="button" aria-label="Next project">→</button>
   </div>
-  <div class="proj-ctas"><button class="btn ink" id="cfOpen" type="button">Open case study →</button><a class="btn" href="#works">Browse by craft →</a></div>
+  <div class="proj-ctas" id="projAdd"><button class="btn ink" id="cfOpen" type="button">Open case study →</button><a class="btn" href="#works">Browse by craft →</a></div>
   <div class="shortcuts"><span>Or jump to</span><a href="#works" data-f="uiux">UI/UX</a><a href="#works" data-f="branding">Branding</a><a href="#works" data-f="social">Social</a><a href="#video">Video</a><a href="#photo">Photography</a></div>
 </section>
 
 <section class="sh" id="works">
   <div class="sh-head">
-    <div><span class="tag">Works</span><h2>Every craft, <span class="serif">side by side.</span></h2></div>
+    <div><span class="tag"><ed-t data-e="copy.wkTag">Works</ed-t></span><h2><ed-t data-e="copy.wk1">Every craft,</ed-t> <span class="serif"><ed-t data-e="copy.wk2">side by side.</ed-t></span></h2></div>
     <div class="fchips" id="fchips" role="group" aria-label="Filter works"></div>
   </div>
   <div class="legend"><span style="background:var(--lime)">dari project</span><span style="background:var(--soft)">karya lepas</span></div>
@@ -565,14 +572,14 @@ html{overflow-x:clip}
 </section>
 
 <section class="sh" id="video">
-  <span class="tag">Video &amp; Motion</span>
-  <h2>Press play, <span class="serif">see it move.</span></h2>
+  <span class="tag"><ed-t data-e="copy.vdTag">Video &amp; Motion</ed-t></span>
+  <h2><ed-t data-e="copy.vd1">Press play,</ed-t> <span class="serif"><ed-t data-e="copy.vd2">see it move.</ed-t></span></h2>
   <div class="vgrid" id="vgrid"></div>
 </section>
 
 <section class="sh" id="photo">
-  <span class="tag">Photography</span>
-  <h2>Frames <span class="serif">I couldn't leave behind.</span></h2>
+  <span class="tag"><ed-t data-e="copy.phTag">Photography</ed-t></span>
+  <h2><ed-t data-e="copy.ph1">Frames</ed-t> <span class="serif"><ed-t data-e="copy.ph2">I couldn't leave behind.</ed-t></span></h2>
   <div class="pgrid" id="pgrid"></div>
   <div class="pstrip" id="pstrip" data-cursor="drag" aria-label="All photos, drag to scroll"></div>
 </section>
@@ -581,11 +588,11 @@ html{overflow-x:clip}
 <div class="band" aria-hidden="true"><div class="track" id="bandTrack"></div></div>
 <footer>
   <section class="contact" id="contact">
-    <div><h2>Let's make <span class="serif">something good.</span></h2>
+    <div><h2><ed-t data-e="copy.ct1">Let's make</ed-t> <span class="serif"><ed-t data-e="copy.ct2">something good.</ed-t></span></h2>
       <div class="row"><button class="btn ink" id="mail" type="button">Copy email</button><span class="btn" id="mailTxt" style="cursor:default"></span></div></div>
     <div class="row" style="margin:0"><a class="btn" id="lnkIg" href="#contact">Instagram</a><a class="btn" id="lnkLi" href="#contact">LinkedIn</a><a class="btn" id="lnkTh" href="#contact">Threads</a></div>
   </section>
-  <div class="foot">© 2026 Qurrota Ainin Jayyidah Sutanto</div>
+  <div class="foot"><ed-t data-e="copy.foot">© 2026 Qurrota Ainin Jayyidah Sutanto</ed-t></div>
 </footer>
 
 <div class="peek" id="peek" aria-hidden="true"></div>
@@ -682,29 +689,52 @@ return {SITE, PROJECTS, CATS, WORKS, VIDEOS, PHOTOS, EXPERIENCE, BRANDS};
 })();
 /* ===================== akhir blok konten ===================== */
 
-/* konten dibaca dari content/site.json (diisi lewat /admin); kalau tidak ada, pakai DEFAULTS di atas */
-let DATA = DEFAULTS;
-try {
-  const res = await fetch('content/site.json', {cache:'no-store'});
-  if (res.ok) {
-    const j = await res.json(); const num = (v, d) => (v === '' || v === null || v === undefined || isNaN(+v)) ? d : +v;
-    const L = (v, d) => Array.isArray(v) && v.length ? v : d;
-    DATA = {
-      SITE: Object.assign({}, DEFAULTS.SITE, Object.fromEntries(Object.entries(j.site || {}).filter(([, v]) => v))),
-      CATS: DEFAULTS.CATS, TEXT: j.text || {}, ACH: j.achievements, EDU: j.education, SKILLS: j.skills, TOOLS: j.tools,
-      PROJECTS: L(j.projects, DEFAULTS.PROJECTS).map(p => ({kind:'ui', pal:0, tags:[], ...p, pal:num(p.pal, 0), cover:p.cover || null, tags:p.tags || [], badge:p.badge || ''})),
-      WORKS: L(j.works, DEFAULTS.WORKS).map(w => ({kind:'ui', r:'sq', ...w, pal:num(w.pal, 0), cover:w.cover || null, project:num(w.project, null)})),
-      VIDEOS: L(j.videos, DEFAULTS.VIDEOS).map((v, i) => ({kind:'video', ...v, pal:num(v.pal, 0), slot:num(v.slot, i + 1), preview:v.preview || null, link:v.link || ''})),
-      PHOTOS: L(j.photos, DEFAULTS.PHOTOS).map(p => ({...p, pal:num(p.pal, 0), n:num(p.n, (p.images || []).length || 6), images:(p.images || []).filter(Boolean)})),
-      EXPERIENCE: L(j.experience, DEFAULTS.EXPERIENCE).map(x => ({kind:'ui', bg:'soft', when:'', role:'', org:'', tag:'Lainnya', position:'', desc:'', ...x, pal:num(x.pal, 0), keys:x.keys || [], photos:(x.photos || []).filter(Boolean)})),
-      BRANDS: L((j.brands || []).map(b => b.name || b).filter(Boolean), DEFAULTS.BRANDS)
-    };
-  }
-} catch (e) { /* file:// atau belum ada: pakai DEFAULTS */ }
+/* konten dibaca dari content/site.json. Mode ?edit = edit langsung di halaman, ?draft = lihat draf */
+const QS = new URLSearchParams(location.search), MODE = QS.has('edit') ? 'edit' : QS.has('draft') ? 'draft' : '', ED = MODE === 'edit';
+let J = null, EDT = null;
+if (MODE) {
+  document.documentElement.classList.add(MODE === 'edit' ? 'ed' : 'dr');
+  if (ED) { document.documentElement.classList.remove('js'); document.body.classList.remove('locked'); }
+  await new Promise((ok, no) => { const x = document.createElement('script'); x.src = 'admin/editor.js'; x.onload = ok; x.onerror = no; document.head.appendChild(x); });
+  EDT = window.AininEditor; J = await EDT.load(MODE);
+} else {
+  try { const res = await fetch('content/site.json', {cache:'no-store'}); if (res.ok) J = await res.json(); } catch (e) { /* belum ada: pakai cadangan */ }
+}
+const DEMO = !J, clone = o => JSON.parse(JSON.stringify(o));
+{
+  const D = DEFAULTS, base = {site:D.SITE, projects:D.PROJECTS, works:D.WORKS, videos:D.VIDEOS, photos:D.PHOTOS.map(p => ({...p, images:[]})), experience:D.EXPERIENCE, brands:D.BRANDS,
+    text:{}, copy:{}, achievements:{others:[]}, education:[], skills:[], tools:[], stickers:['curious','layout-savvy','clean-ish','playful','Versatile','UI/UX','Branding','Figma']};
+  if (DEMO) { ['achievements','education','skills','tools'].forEach(k => delete base[k]); }
+  J = Object.assign(clone(base), J || {});
+  J.brands = J.brands.map(x => typeof x === 'string' ? {name:x} : x);
+}
+const RAW = J;
+const V = EDT ? EDT.view(clone(J)) : J;
+const num = (v, d) => (v === '' || v === null || v === undefined || isNaN(+v)) ? d : +v;
+const arr = v => ED ? (v || []) : (v || []).filter(Boolean);
+const DATA = {
+  SITE: Object.assign({}, DEFAULTS.SITE, Object.fromEntries(Object.entries(V.site || {}).filter(([, v]) => v))),
+  CATS: DEFAULTS.CATS, ACH: V.achievements, EDU: V.education, SKILLS: V.skills, TOOLS: V.tools, STICKERS: V.stickers,
+  PROJECTS: V.projects.map(p => ({kind:'ui', title:'', pitch:'', ...p, pal:num(p.pal, 0), cover:p.cover || null, tags:p.tags || [], badge:p.badge || ''})),
+  WORKS: V.works.map(w => ({kind:'ui', t:'', cat:'uiux', r:'sq', ...w, pal:num(w.pal, 0), cover:w.cover || null, project:num(w.project, null)})),
+  VIDEOS: V.videos.map((v, i) => ({kind:'video', t:'', type:'', ...v, pal:num(v.pal, 0), slot:i + 1, preview:v.preview || null, link:v.link || ''})),
+  PHOTOS: V.photos.map(p => ({title:'', ...p, pal:num(p.pal, 0), n:num(p.n, 3), images:arr(p.images)})),
+  EXPERIENCE: V.experience.map(x => ({kind:'ui', bg:'soft', when:'', role:'', org:'', tag:'Lainnya', position:'', desc:'', ...x, pal:num(x.pal, 0), keys:arr(x.keys), photos:arr(x.photos)})),
+  BRANDS: V.brands
+};
 const {SITE, CATS, PROJECTS, WORKS, VIDEOS, PHOTOS, EXPERIENCE, BRANDS} = DATA;
 WORKS.forEach(w => { if (!PROJECTS[w.project]) w.project = null; });
-['cv','instagram','linkedin','threads'].forEach(k => { if (SITE[k] && !/^(https?:|\/|img\/)/.test(SITE[k])) SITE[k] = 'https://' + SITE[k]; });
+['cv','instagram','linkedin','threads'].forEach(k => { if (SITE[k] && !/^(https?:|blob:|\/|img\/)/.test(SITE[k])) SITE[k] = 'https://' + SITE[k]; });
 
+/* penanda untuk mode edit; di mode publik hanya mengembalikan teks biasa */
+const T = (path, v) => ED ? `<ed-t data-e="${path}">${esc(v || '')}</ed-t>` : esc(v || '');
+const IM = path => ED ? ` data-img="${path}"` : '';
+const IT = path => ED ? ` data-item="${path}"` : '';
+const LS = path => ED ? ` data-list="${path}"` : '';
+const B = ED ? 'div' : 'button';
+const setText = (el, path, v) => { if (ED) { const c = el.firstElementChild; if (!c || c.dataset.e !== path) { el.innerHTML = T(path, v); EDT.dress(el); } } else el.textContent = v || ''; };
+document.querySelectorAll('ed-t[data-e]').forEach(n => { const v = n.dataset.e.split('.').reduce((o, k) => o && o[k], V); if (typeof v === 'string') n.textContent = v; });
+if (!ED) [['.brands', BRANDS],['#experience', EXPERIENCE],['#projects', PROJECTS],['#works', WORKS],['#video', VIDEOS],['#photo', PHOTOS]].forEach(([q, l]) => { if (!l.length) { document.querySelector(q).hidden = true; document.querySelectorAll(`a[href="${q}"]`).forEach(x => x.hidden = true); } });
 
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -766,18 +796,19 @@ if (FINE) {
   let sweeps = 0, acc = 0, px = null, py = null, opened = false;
   const dots = $$('#dots i');
   function open(auto) {
+    if (ED) { $('#top').scrollIntoView(); return; }
     if (opened) return; opened = true; document.body.classList.remove('locked'); wel.classList.add('gone'); vis = false;
     if (!auto) scrollTo({top:0, behavior:'auto'});
   }
   window.__openWelcome = open;
   on(wel, 'pointermove', e => {
-    const r = size(); tx = e.clientX - r.left; ty = e.clientY - r.top; user = true;
+    const r = size(); tx = e.clientX - r.left; ty = e.clientY - r.top; user = true; if (ED) return;
     if (px !== null) acc += Math.hypot(e.clientX - px, e.clientY - py); px = e.clientX; py = e.clientY;
     if (acc > 650 && sweeps < 3) { acc = 0; sweeps++; dots.forEach((d, i) => d.classList.toggle('on', i < sweeps)); if (sweeps === 3) setTimeout(() => open(), 450); }
   });
   on(wel, 'pointerleave', () => { user = false; px = null; });
-  $$('.top a[href^="#"]').forEach(a => on(a, 'click', () => { if (!opened) { wel.style.transition = 'none'; open(true); } }));
-  if (/^#(about|experience|achievements|skills|projects|works|video|photo|contact)$/.test(location.hash)) open(true);
+  $$('.top a[href^="#"]').forEach(a => on(a, 'click', () => { if (!opened && !ED) { wel.style.transition = 'none'; open(true); } }));
+  if (!ED && /^#(about|experience|achievements|skills|projects|works|video|photo|contact)$/.test(location.hash)) open(true);
   const r0 = size(); lx = tx = r0.width * .68; ly = ty = r0.height * .5; put(lx, ly);
   function loop(ts) {
     if (!vis) { raf = null; return; }
@@ -792,45 +823,47 @@ if (FINE) {
   on($('#enterBtn'), 'click', e => { e.preventDefault(); open(); });
 })();
 
-/* ---------- teks dari formulir admin ---------- */
+/* ---------- prestasi, pendidikan, skill ---------- */
 (function () {
-  const T = DATA.TEXT || {}, set = (id, v) => { if (v) $(id).textContent = v; };
-  set('#tIntro', T.intro); set('#tBased', T.based); set('#tStudy', T.study); set('#tFocus', T.focus); set('#tOpen', T.open); set('#tBrands', T.brandsNote);
-  const A = DATA.ACH || {}, bg = ['lilac','mint','soft'];
-  set('#aYear', A.year); set('#aBig', A.big); set('#aTitle', A.title); set('#aDesc', A.desc);
-  if (A.others) $('#achSide').innerHTML = A.others.map((o, i) => `<div style="background:var(--${bg[i % 3]})"><i></i><span><b>${esc(o.title || '')}</b><small>${esc(o.sub || '')}</small></span></div>`).join('');
-  if (DATA.EDU) $('#eduList').innerHTML = DATA.EDU.map(e => `<div style="margin-top:10px"><h3>${esc(e.school || '')}</h3><p>${esc(e.major || '')}</p><p style="color:var(--mute);font-size:14px">${esc(e.detail || '')}</p></div>`).join('');
-  const chips = (id, l, c) => { if (l) $(id).innerHTML = l.map(x => `<span style="background:${c}">${esc(x)}</span>`).join(''); };
-  chips('#skList', DATA.SKILLS, 'var(--lilac)'); chips('#tlList', DATA.TOOLS, '#fff');
+  const A = DATA.ACH || {}, bg = ['lilac','mint','soft'], mark = (id, p) => { if (ED) $(id).dataset.list = p; };
+  if (A.others) $('#achSide').innerHTML = A.others.map((o, i) => `<div style="background:var(--${bg[i % 3]})"${IT(`achievements.others.${i}`)}><i></i><span><b>${T(`achievements.others.${i}.title`, o.title)}</b><small>${T(`achievements.others.${i}.sub`, o.sub)}</small></span></div>`).join('');
+  if (DATA.EDU) $('#eduList').innerHTML = DATA.EDU.map((e, i) => `<div style="margin-top:10px"${IT(`education.${i}`)}><h3>${T(`education.${i}.school`, e.school)}</h3><p>${T(`education.${i}.major`, e.major)}</p><p style="color:var(--mute);font-size:14px">${T(`education.${i}.detail`, e.detail)}</p></div>`).join('');
+  const chips = (id, l, c, p) => { if (l) $(id).innerHTML = l.map((x, i) => `<span style="background:${c}"${IT(`${p}.${i}`)}>${T(`${p}.${i}`, x)}</span>`).join(''); };
+  chips('#skList', DATA.SKILLS, 'var(--lilac)', 'skills'); chips('#tlList', DATA.TOOLS, '#fff', 'tools');
+  if (ED) { chips('#stkEdit', DATA.STICKERS, 'var(--mint)', 'stickers'); $('#stkEdit').hidden = false; }
+  mark('#achSide', 'achievements.others'); mark('#eduList', 'education'); mark('#skList', 'skills'); mark('#tlList', 'tools'); mark('#stkEdit', 'stickers');
 })();
 
 /* ---------- hero ---------- */
 (function () {
-  const hp = $('#heroPhoto');
+  const hp = $('#heroPhoto'); if (ED) hp.dataset.img = 'site.heroPhoto';
   hp.innerHTML = SITE.heroPhoto ? `<img src="${esc(SITE.heroPhoto)}" alt="Foto Ainin">` :
-    `<svg viewBox="0 0 200 260" aria-hidden="true"><circle cx="100" cy="92" r="46" fill="#DCCDF5"/><path d="M14 260c0-62 36-98 86-98s86 36 86 98z" fill="#DCCDF5"/></svg><span>taruh foto cutout kamu di sini</span>`;
+    `<svg viewBox="0 0 200 260" aria-hidden="true"><circle cx="100" cy="92" r="46" fill="#DCCDF5"/><path d="M14 260c0-62 36-98 86-98s86 36 86 98z" fill="#DCCDF5"/></svg>${ED ? '' : '<span>taruh foto cutout kamu di sini</span>'}`;
   const hero = $('#top');
-  if (FINE && !RM) on(hero, 'pointermove', e => { const r = hero.getBoundingClientRect(); hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5) * 2); hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5) * 2); });
+  if (FINE && !RM && !ED) on(hero, 'pointermove', e => { const r = hero.getBoundingClientRect(); hero.style.setProperty('--px', ((e.clientX - r.left) / r.width - .5) * 2); hero.style.setProperty('--py', ((e.clientY - r.top) / r.height - .5) * 2); });
   $$('[data-tilt]').forEach(el => {
-    on(el, 'pointermove', e => { if (RM) return; const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`; el.style.setProperty('--sx', (x + .5) * 100 + '%'); el.style.setProperty('--sy', (y + .5) * 100 + '%'); });
+    on(el, 'pointermove', e => { if (RM || ED) return; const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; el.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg)`; el.style.setProperty('--sx', (x + .5) * 100 + '%'); el.style.setProperty('--sy', (y + .5) * 100 + '%'); });
     on(el, 'pointerleave', () => { el.style.transform = ''; });
   });
   $('#cnt').textContent = `${PROJECTS.length} projects · ${WORKS.length}+ works`;
-  const cv = $('#cvBtn'); if (SITE.cv) { cv.href = SITE.cv; cv.target = '_blank'; cv.rel = 'noopener'; } else on(cv, 'click', e => { e.preventDefault(); say('CV segera tersedia'); });
+  const cv = $('#cvBtn'); if (ED) cv.dataset.set = 'cv'; else if (SITE.cv) { cv.href = SITE.cv; cv.target = '_blank'; cv.rel = 'noopener'; } else on(cv, 'click', e => { e.preventDefault(); say('CV segera tersedia'); });
   const mk = (id, k, p) => { $(id).innerHTML = art(k, p); };
   mk('#chipA', 'photo', 0); mk('#chipB', 'brand', 3); mk('#chipC', 'ui', 1);
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.5});
   $$('.hl,.mark,.note').forEach(n => io.observe(n));
-  $('#brandTrack').innerHTML = [...BRANDS, ...BRANDS].map(b => `<span class="logo-pill">${esc(b)}</span>`).join('');
-  const band = 'Open to internships · collaborations · design projects';
-  $('#bandTrack').innerHTML = Array.from({length:8}, () => `<span>${band}</span>`).join('');
+  const logo = b => b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name || '')}">` : '';
+  if (ED) { const bt = $('#brandTrack'); bt.dataset.list = 'brands'; bt.innerHTML = BRANDS.map((b, i) => `<div class="logo-ed"${IT(`brands.${i}`)}><span class="logo-pill"${IM(`brands.${i}.logo`)}>${logo(b)}</span>${T(`brands.${i}.name`, b.name)}</div>`).join(''); }
+  else { let l = BRANDS.filter(b => b.logo || b.name); while (l.length && l.length < 8) l = [...l, ...l]; $('#brandTrack').innerHTML = [...l, ...l].map(b => `<span class="logo-pill">${logo(b) || esc(b.name)}</span>`).join(''); }
+  const band = (V.copy && V.copy.band) ?? 'Open to internships · collaborations · design projects';
+  $('#bandTrack').innerHTML = Array.from({length: ED ? 1 : 8}, () => `<span>${T('copy.band', band)}</span>`).join('');
   const spy = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) $$('.pillnav a').forEach(a => a.classList.toggle('on', a.dataset.spy === e.target.id)); }), {rootMargin:'-45% 0px -50% 0px'});
   ['about','experience','achievements','skills'].forEach(id => spy.observe(document.getElementById(id)));
 })();
 
 /* ---------- experience + hover peek ---------- */
 (function () {
-  $('#xpList').innerHTML = EXPERIENCE.map((x, i) => `<article class="xp" data-i="${i}"><div class="xph" data-cursor="foto">${[0,1,2].map(k => `<div class="tile">${x.photos && x.photos[k] ? `<img src="${esc(x.photos[k])}" alt="">` : art(x.kind, (x.pal + k * 2) % 6)}</div>`).join('')}</div><div><div class="when">${esc(x.when)}</div><h3>${esc(x.role)}</h3><p class="org">${esc(x.org)}</p>${x.position ? `<span class="role">${esc(x.position)}</span>` : ''}<p>${esc(x.desc)}</p><div class="xkw">${x.keys.map(k => `<span>${esc(k)}</span>`).join('')}</div></div><span class="tag" style="background:var(--${x.bg})">${esc(x.tag)}</span></article>`).join('');
+  if (ED) $('#xpList').dataset.list = 'experience';
+  $('#xpList').innerHTML = EXPERIENCE.map((x, i) => { const P = `experience.${i}`; return `<article class="xp" data-i="${i}"${IT(P)}><div class="xph" data-cursor="foto">${[0,1,2].map(k => `<div class="tile"${IM(`${P}.photos.${k}`)}>${x.photos[k] ? `<img src="${esc(x.photos[k])}" alt="">` : art(x.kind, (x.pal + k * 2) % 6)}</div>`).join('')}</div><div><div class="when">${T(P + '.when', x.when)}</div><h3>${T(P + '.role', x.role)}</h3><p class="org">${T(P + '.org', x.org)}</p>${x.position || ED ? `<span class="role">${T(P + '.position', x.position)}</span>` : ''}<p>${T(P + '.desc', x.desc)}</p><div class="xkw"${LS(P + '.keys')}>${x.keys.map((k, n) => `<span${IT(`${P}.keys.${n}`)}>${T(`${P}.keys.${n}`, k)}</span>`).join('')}</div></div><span class="tag" style="background:var(--${x.bg})">${esc(x.tag)}</span></article>`; }).join('');
   const xio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); xio.unobserve(e.target); } }), {threshold:.6});
   $$('.xp').forEach(n => xio.observe(n));
   const XC = ['All', ...new Set(EXPERIENCE.map(x => x.tag))];
@@ -844,7 +877,8 @@ if (FINE) {
 /* ---------- stickers (tiny physics) ---------- */
 (function () {
   const box = $('#sbox'); if (!box) return;
-  const defs = [['curious','pill','var(--lilac)','#16161A',-6],['layout-savvy','rect','var(--ink)','#fff',4],['clean-ish','pill','#fff','#16161A',-3],['playful','blob','var(--lime)','#16161A',7],['Versatile','star','var(--violet)','#fff',-5],['UI/UX','pill','var(--mint)','#16161A',3],['Branding','rect','var(--gold)','#16161A',-4],['Figma','pill','var(--soft)','#16161A',5]];
+  const looks = [['pill','var(--lilac)','#16161A',-6],['rect','var(--ink)','#fff',4],['pill','#fff','#16161A',-3],['blob','var(--lime)','#16161A',7],['star','var(--violet)','#fff',-5],['pill','var(--mint)','#16161A',3],['rect','var(--gold)','#16161A',-4],['pill','#fff','#16161A',5]];
+  const defs = (DATA.STICKERS || []).filter(Boolean).map((t, i) => [t, ...looks[i % looks.length]]);
   const bodies = defs.map(([t, shape, bg, fg, rot]) => {
     const el = document.createElement('div'); el.className = 'stk ' + shape; el.textContent = t; el.style.background = bg; el.style.color = fg; if (shape === 'pill' && bg === '#fff') el.style.border = '1.5px solid #16161A';
     el.dataset.cursor = 'drag'; box.appendChild(el); return {el, rot, x:0, y:0, w:0, h:0, vx:0, vy:0, drag:false};
@@ -905,42 +939,56 @@ const CASE0 = {tagline:'[satu kalimat pitch]', role:'[Peran kamu]', timeline:'[B
   versions:[{why:'[alasan v1 tidak dipilih]'},{why:'[alasan v2 tidak dipilih]'},{why:'[alasan v3 dipilih]', chosen:true}],
   decision:'[Pelajaran dari keputusan ini]', why:'[Alasan memilih arah ini]'};
 function openCase(pi) {
+  if (!PROJECTS[pi]) return;
   const p = PROJECTS[pi]; let full = true; const el = $('#case');
   const has = k => p.tags.some(t => t.toLowerCase().startsWith(k));
-  const C = p.case || CASE0, arr = v => (v || []).filter(Boolean);
+  const P = `projects.${pi}`, K = P + '.case';
+  if (ED && !RAW.projects[pi].case) { RAW.projects[pi].case = clone(CASE0); p.case = clone(CASE0); }
+  const C = p.case || (DEMO ? CASE0 : {});
   const notes = arr(C.ideas).slice(0, 6), vers = arr(C.versions).slice(0, 3);
   const nbg = ['var(--gold)','var(--mint)','var(--lilac)','#fff','var(--mint)','var(--lilac)'];
   let pick = vers.findIndex(v => v.chosen); if (pick < 0) pick = vers.length - 1;
   const pic = (u, fb) => u ? `<img src="${esc(u)}" alt="" style="width:100%;height:100%;object-fit:cover">` : fb;
-  const step = (l, t, d, body) => `<div class="step"><div class="t"><small>${l}</small><b>${t}</b><p>${esc(d || '')}</p></div><div>${body}</div></div>`;
-  const ol = l => arr(l).map((x, i) => `${i + 1}. ${esc(x)}`).join('<br>');
-  const gal = (l, kind, n) => arr(l).length ? arr(l).map(u => pic(u)) : Array.from({length:n}, (_, i) => art(kind, (p.pal + i) % 6));
+  const step = (l, t, d, path, body) => `<div class="step"><div class="t"><small>${l}</small><b>${t}</b><p>${T(`${K}.${path}`, d)}</p></div><div>${body}</div></div>`;
+  const ol = (l, n) => ED ? `<div class="ol"${LS(`${K}.${n}`)}>${arr(l).map((x, i) => `<div${IT(`${K}.${n}.${i}`)}>${i + 1}. ${T(`${K}.${n}.${i}`, x)}</div>`).join('')}</div>` : arr(l).map((x, i) => `${i + 1}. ${esc(x)}`).join('<br>');
+  const gal = (l, kind, n) => arr(l).length || !DEMO ? arr(l).map(u => pic(u, '')) : Array.from({length:n}, (_, i) => art(kind, (p.pal + i) % 6));
   let no = 0;
   const chap = (title, body) => `<section class="chap"><h3><em>0${++no}</em>${title}</h3>${body}</section>`;
   function html() {
     no = 0;
+    const board = ED
+      ? `<div class="snl"${LS(K + '.ideas')}>${notes.map((n, i) => `<div class="sn" style="background:${nbg[i]}"${IT(`${K}.ideas.${i}`)}>${T(`${K}.ideas.${i}`, n)}</div>`).join('')}</div>`
+      : notes.length ? `<div class="board" id="board">${notes.map((n, i) => `<div class="sn" style="left:${14 + (i % 3) * 150}px;top:${14 + Math.floor(i / 3) * 112}px;background:${nbg[i]};transform:rotate(${[-3,2,-2,3,-4,2][i]}deg)">${esc(n)}</div>`).join('')}</div>` : '';
+    const sketch = ED
+      ? `<div class="two"><figure><div class="slot"${IM(K + '.sketchImg')}>${pic(C.sketchImg, '')}</div>Foto sketsa</figure><figure><div class="slot"${IM(K + '.finalImg')}>${pic(C.finalImg, '')}</div>Hasil akhir (kosong = pakai cover)</figure></div>`
+      : `<div class="cmp" id="cmp" style="height:320px"><div>${pic(C.sketchImg, art('ui', 3))}</div><div class="after">${pic(C.finalImg || p.cover, art(p.kind, p.pal))}</div><span class="hd"></span><input type="range" min="0" max="100" value="50" aria-label="Geser dari sketsa ke hasil akhir"></div>`;
+    const explore = ED
+      ? `<div class="vers"${LS(K + '.versions')}>${vers.map((v, i) => `<figure${IT(`${K}.versions.${i}`)}><div class="ver" aria-pressed="${i === pick}"${IM(`${K}.versions.${i}.img`)}>${pic(v.img, '')}<span>v${i + 1}${i === pick ? ' · dipilih' : ''}</span></div>${T(`${K}.versions.${i}.why`, v.why)}</figure>`).join('')}</div>`
+      : vers.length ? `<div class="vers">${vers.map((v, i) => `<button class="ver" type="button" data-v="${i}" aria-pressed="${i === pick}">${pic(v.img, art(p.kind, (p.pal + i * 2) % 6))}<span>v${i + 1}${i === pick ? ' · dipilih' : ''}</span></button>`).join('')}</div><p id="vwhy" style="margin-top:10px;font-size:14px;color:var(--mute)">${esc(vers[pick].why || '')}</p>` : '';
     const steps = [
-      (notes.length || arr(C.keywords).length) && step('A', 'Brainstorm', C.brainstorm, `${notes.length ? `<div class="board" id="board">${notes.map((n, i) => `<div class="sn" style="left:${14 + (i % 3) * 150}px;top:${14 + Math.floor(i / 3) * 112}px;background:${nbg[i]};transform:rotate(${[-3,2,-2,3,-4,2][i]}deg)">${esc(n)}</div>`).join('')}</div>` : ''}<div class="kw">${arr(C.keywords).map(k => `<span>${esc(k)}</span>`).join('')}</div>`),
-      (C.sketch || C.sketchImg) && step('B', 'Sketch', C.sketch, `<div class="cmp" id="cmp" style="height:320px"><div>${pic(C.sketchImg, art('ui', 3))}</div><div class="after">${pic(C.finalImg || p.cover, art(p.kind, p.pal))}</div><span class="hd"></span><input type="range" min="0" max="100" value="50" aria-label="Geser dari sketsa ke hasil akhir"></div>`),
-      vers.length && step('C', 'Explore', C.explore, `<div class="vers">${vers.map((v, i) => `<button class="ver" type="button" data-v="${i}" aria-pressed="${i === pick}">${pic(v.img, art(p.kind, (p.pal + i * 2) % 6))}<span>v${i + 1}${i === pick ? ' · dipilih' : ''}</span></button>`).join('')}</div><p id="vwhy" style="margin-top:10px;font-size:14px;color:var(--mute)">${esc(vers[pick].why || '')}</p>`),
-      C.why && step('D', 'Decision', C.decision, `<div class="why"><small>WHY THIS DIRECTION</small>${esc(C.why)}</div>`)
+      (ED || notes.length || arr(C.keywords).length) && step('A', 'Brainstorm', C.brainstorm, 'brainstorm', `${board}<div class="kw"${LS(K + '.keywords')}>${arr(C.keywords).map((k, i) => `<span${IT(`${K}.keywords.${i}`)}>${T(`${K}.keywords.${i}`, k)}</span>`).join('')}</div>`),
+      (ED || C.sketchImg || (DEMO && C.sketch)) && step('B', 'Sketch', C.sketch, 'sketch', sketch),
+      (ED || vers.length) && step('C', 'Explore', C.explore, 'explore', explore),
+      (ED || C.why) && step('D', 'Decision', C.decision, 'decision', `<div class="why"><small>WHY THIS DIRECTION</small>${T(K + '.why', C.why)}</div>`)
     ].filter(Boolean).join('');
     const process = full && steps ? chap('Process', steps) : '';
-    const wide = (l, kind) => { const g = gal(l, kind, 2); return `<div class="two">${g.map(x => `<div class="cmp" style="height:300px">${x}</div>`).join('')}</div>`; };
-    const phones = (l, kind) => `<div class="phones">${gal(l, kind, 4).map(x => `<div class="phone">${x}</div>`).join('')}</div>`;
-    const brand = has('brand') ? chap('Brand guidelines', wide(C.brandImgs, 'brand')) : '';
-    const social = has('social') ? chap('Social media', phones(C.socialImgs, 'social')) : '';
-    const ui = has('ui') ? chap('UI/UX', phones(C.uiImgs, 'ui')) : '';
-    const meta = [['ROLE', C.role], ['TIMELINE', C.timeline], ['TOOLS', C.tools], ['TEAM', C.team]].filter(m => m[1]);
+    const G = (l, kind, name, title, wide) => {
+      if (!ED && !DEMO && !arr(l).length) return '';
+      if (DEMO && !has(kind)) return '';
+      return chap(title, `<div class="${wide ? 'two' : 'phones'}"${LS(`${K}.${name}`)}>${gal(l, kind, wide ? 2 : 4).map((x, i) => `<div class="${wide ? 'cmp' : 'phone'}"${wide ? ' style="height:300px"' : ''}${IT(`${K}.${name}.${i}`)}${IM(`${K}.${name}.${i}`)}>${x}</div>`).join('')}</div>`);
+    };
+    const brand = G(C.brandImgs, 'brand', 'brandImgs', 'Brand guidelines', true), social = G(C.socialImgs, 'social', 'socialImgs', 'Social media'), ui = G(C.uiImgs, 'ui', 'uiImgs', 'UI/UX');
+    const meta = [['ROLE', 'role'], ['TIMELINE', 'timeline'], ['TOOLS', 'tools'], ['TEAM', 'team']].filter(m => ED || C[m[1]]);
     return `<div class="case-in"><div class="case-top"><button class="btn closeb" type="button" id="cClose">← Close</button><div class="seg" role="group" aria-label="Depth"><button type="button" data-m="q" aria-pressed="${!full}">Quick view</button><button type="button" data-m="f" aria-pressed="${full}">Full process</button></div></div>
-      <div>${p.badge ? `<span class="tag" style="background:var(--gold)">${esc(p.badge)}</span>` : ''}<h2 style="margin-top:12px">${esc(p.title)} <span class="serif">${esc(C.tagline || '')}</span></h2></div>
-      <div class="case-cover">${cover(p)}</div>
-      ${meta.length ? `<div class="meta4">${meta.map(m => `<div><small>${m[0]}</small><span>${esc(m[1])}</span></div>`).join('')}</div>` : ''}
-      <div class="two">${arr(C.objective).length ? `<div class="box" style="background:var(--lilac)"><b class="k">OBJECTIVE</b>${ol(C.objective)}</div>` : ''}${arr(C.result).length ? `<div class="box" style="background:var(--mint)"><b class="k">RESULTS</b>${ol(C.result)}</div>` : ''}</div>
+      <div>${p.badge ? `<span class="tag" style="background:var(--gold)">${esc(p.badge)}</span>` : ''}<h2 style="margin-top:12px">${T(P + '.title', p.title)} <span class="serif">${T(K + '.tagline', C.tagline)}</span></h2></div>
+      <div class="case-cover"${IM(P + '.cover')}>${cover(p)}</div>
+      ${meta.length ? `<div class="meta4">${meta.map(m => `<div><small>${m[0]}</small><span>${T(`${K}.${m[1]}`, C[m[1]])}</span></div>`).join('')}</div>` : ''}
+      <div class="two">${ED || arr(C.objective).length ? `<div class="box" style="background:var(--lilac)"><b class="k">OBJECTIVE</b>${ol(C.objective, 'objective')}</div>` : ''}${ED || arr(C.result).length ? `<div class="box" style="background:var(--mint)"><b class="k">RESULTS</b>${ol(C.result, 'result')}</div>` : ''}</div>
       ${process}${brand}${social}${ui}
       <button class="nextp" type="button" id="cNext"><span>Next project: ${esc(PROJECTS[(pi + 1) % PROJECTS.length].title)}</span><span>→</span></button></div>`;
   }
   function bind() {
+    if (ED) { EDT.dress(el); window.__case = pi; }
     on($('#cClose'), 'click', () => closeOv(el));
     $$('.seg button', el).forEach(b => on(b, 'click', () => { full = b.dataset.m === 'f'; const y = el.scrollTop; el.innerHTML = html(); bind(); el.scrollTop = y; }));
     on($('#cNext'), 'click', () => { el.scrollTop = 0; openCase((pi + 1) % PROJECTS.length); });
@@ -953,19 +1001,19 @@ function openCase(pi) {
     });
     const cmp = $('#cmp', el);
     if (cmp) { const inp = $('input', cmp), af = $('.after', cmp), hd = $('.hd', cmp); on(inp, 'input', () => { af.style.clipPath = `inset(0 0 0 ${inp.value}%)`; hd.style.left = inp.value + '%'; }); }
-    $$('.ver', el).forEach(v => on(v, 'click', () => { $$('.ver', el).forEach(x => x.setAttribute('aria-pressed', x === v)); $('#vwhy', el).textContent = vers[+v.dataset.v].why || ''; }));
+    if (!ED) $$('.ver', el).forEach(v => on(v, 'click', () => { $$('.ver', el).forEach(x => x.setAttribute('aria-pressed', x === v)); $('#vwhy', el).textContent = vers[+v.dataset.v].why || ''; }));
   }
   el.innerHTML = html(); el.scrollTop = 0; bind(); openOv(el);
 }
-on($('#achCase'), 'click', () => openCase(0));
+on($('#achCase'), 'click', () => openCase(0)); if (!PROJECTS.length) $('#achCase').hidden = true;
 
 /* ---------- projects: stack that fans into a coverflow ---------- */
 (function () {
-  const cf = $('#cf'); const n = PROJECTS.length;
-  cf.innerHTML = PROJECTS.map((p, i) => `<button class="cf-card" type="button" data-i="${i}" aria-label="${esc(p.title)}"><div class="art">${cover(p)}</div>${p.badge ? `<span class="gb">${esc(p.badge)}</span>` : ''}<div class="lab pill"><span>${esc(p.title)}</span><b>→</b></div></button>`).join('');
+  const cf = $('#cf'); const n = PROJECTS.length; if (ED) $('#projAdd').dataset.list = 'projects'; if (!n) { $('.cf-info').hidden = $('#cfOpen').hidden = true; return; }
+  cf.innerHTML = PROJECTS.map((p, i) => `<${B} class="cf-card" type="button" data-i="${i}" aria-label="${esc(p.title)}"${IT(`projects.${i}`)}${IM(`projects.${i}.cover`)}><div class="art">${cover(p)}</div>${p.badge ? `<span class="gb">${T(`projects.${i}.badge`, p.badge)}</span>` : ''}<div class="lab pill"><span>${T(`projects.${i}.title`, p.title)}</span><b>→</b></div></${B}>`).join('');
   const cards = $$('.cf-card', cf);
   let pos = 0, target = 0, fan = RM ? 1 : 0, vis = false, raf = null, drag = null, moved = 0;
-  function info() { const i = ((Math.round(target) % n) + n) % n; $('#cfTitle').textContent = PROJECTS[i].title; $('#cfSub').textContent = PROJECTS[i].pitch; return i; }
+  function info() { const i = ((Math.round(target) % n) + n) % n; const q = ED ? RAW.projects[i] : PROJECTS[i]; setText($('#cfTitle'), `projects.${i}.title`, q.title); setText($('#cfSub'), `projects.${i}.pitch`, q.pitch); if (ED) cards.forEach((c, k) => c.classList.toggle('cur', k === i)); return i; }
   function render() {
     cards.forEach((c, i) => {
       let d = i - pos; d = d - n * Math.round(d / n); const ad = Math.abs(d), f = fan;
@@ -1001,7 +1049,8 @@ on($('#achCase'), 'click', () => openCase(0));
 let applyFilter = () => {};
 (function () {
   const gw = $('#gw'), chips = $('#fchips');
-  gw.innerHTML = WORKS.map((w, i) => `<button class="w w-${w.r}" type="button" data-i="${i}" data-cat="${w.cat}" data-cursor="${w.cat === 'video' ? 'play' : 'view'}"><div class="art">${cover(w)}</div><span class="org ${w.project !== null ? 'pj' : ''}">${w.project !== null ? 'dari ' + esc(PROJECTS[w.project].title) : 'karya lepas'}</span>${w.cat === 'video' ? '<span class="pl"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z" fill="#16161A"/></svg></span>' : ''}<div class="lab pill"><span>${esc(w.t)} · ${CATS[w.cat]}</span><b>→</b></div></button>`).join('');
+  if (ED) gw.dataset.list = 'works';
+  gw.innerHTML = WORKS.map((w, i) => `<${B} class="w w-${w.r}" type="button" data-i="${i}" data-cat="${w.cat}" data-cursor="${w.cat === 'video' ? 'play' : 'view'}"${IT(`works.${i}`)}${IM(`works.${i}.cover`)}><div class="art">${cover(w)}</div><span class="org ${w.project !== null ? 'pj' : ''}">${w.project !== null ? 'dari ' + esc(PROJECTS[w.project].title) : 'karya lepas'}</span>${w.cat === 'video' ? '<span class="pl"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M3 1l10 6-10 6z" fill="#16161A"/></svg></span>' : ''}<div class="lab pill"><span>${T(`works.${i}.t`, w.t)} · ${CATS[w.cat]}</span><b>→</b></div></${B}>`).join('');
   const count = c => c === 'all' ? WORKS.length : WORKS.filter(w => w.cat === c).length;
   const cats = ['all', ...Object.keys(CATS)].filter(c => count(c) > 0);
   chips.innerHTML = cats.map(c => `<button class="fchip" type="button" data-c="${c}" aria-pressed="${c === 'all'}">${c === 'all' ? 'All' : CATS[c]} <small>${count(c)}</small></button>`).join('');
@@ -1020,7 +1069,7 @@ let applyFilter = () => {};
   $$('.fchip', chips).forEach(b => on(b, 'click', () => applyFilter(b.dataset.c)));
   tiles.forEach(t => on(t, 'click', () => {
     const w = WORKS[t.dataset.i];
-    if (w.cat === 'video') return openPlayer({t:w.t, kind:w.kind, pal:w.pal});
+    if (w.cat === 'video') return openPlayer(w);
     const items = WORKS.filter(x => (x.cat === w.cat)).map(x => ({html:cover(x), cap:(x.project !== null ? 'dari ' + PROJECTS[x.project].title : 'karya lepas')}));
     openLight(items, WORKS.filter(x => x.cat === w.cat).indexOf(w), `${w.t} · ${CATS[w.cat]}`);
   }));
@@ -1030,7 +1079,8 @@ let applyFilter = () => {};
 let stopPlayer = () => {}; let openPlayer = () => {};
 (function () {
   const g = $('#vgrid');
-  g.innerHTML = VIDEOS.map((v, i) => `<button class="vc vc${v.slot}" type="button" data-i="${i}" data-cursor="play"><div class="art">${v.preview ? '' : cover(v)}${v.preview ? `<video muted loop playsinline preload="none" src="${esc(v.preview)}"></video>` : ''}</div><span class="kind">${esc(v.type)}</span><span class="play"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3l13 8-13 8z" fill="#16161A"/></svg></span><div class="lab pill"><span>${esc(v.t)}</span><b>→</b></div><i class="bar"></i></button>`).join('');
+  if (ED) g.dataset.list = 'videos';
+  g.innerHTML = VIDEOS.map((v, i) => `<${B} class="vc vc${v.slot > 7 ? 'x' : v.slot}" type="button" data-i="${i}" data-cursor="play"${IT(`videos.${i}`)}${IM(`videos.${i}.cover`)}><div class="art">${v.preview && !v.cover ? '' : cover(v)}${v.preview ? `<video muted loop playsinline preload="none" src="${esc(v.preview)}"${v.cover ? ' class="ov-v"' : ''}></video>` : ''}</div><span class="kind">${T(`videos.${i}.type`, v.type)}</span><span class="play"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M6 3l13 8-13 8z" fill="#16161A"/></svg></span><div class="lab pill"><span>${T(`videos.${i}.t`, v.t)}</span><b>→</b></div><i class="bar"></i></${B}>`).join('');
   $$('.vc', g).forEach(c => {
     const vid = $('video', c);
     const start = () => { c.classList.add('prev'); vid && vid.play().catch(() => {}); };
@@ -1049,11 +1099,12 @@ let stopPlayer = () => {}; let openPlayer = () => {};
 
 /* ---------- photography: fanned stacks + lightbox + drag strip ---------- */
 (function () {
-  const series = PHOTOS.map((s, si) => ({...s, imgs: (s.images && s.images.length ? s.images.map(u => ({html:`<img src="${esc(u)}" alt="" style="width:100%;height:100%;object-fit:cover">`, cap:s.title})) : Array.from({length:s.n}, (_, k) => ({html:art('photo', (s.pal + k) % 6), cap:`${s.title}`})))}));
-  $('#pgrid').innerHTML = series.map((s, i) => `<button class="pstk" type="button" data-i="${i}" data-cursor="open"><div class="pstage">${[0,1,2].map(k => `<div class="ph">${s.images && s.images[k] ? `<img src="${esc(s.images[k])}" alt="" style="width:100%;height:100%;object-fit:cover">` : art('photo', (s.pal + k * 2) % 6)}</div>`).join('')}</div><div class="pinfo"><div><b>${esc(s.title)}</b><small>${s.images && s.images.length ? s.images.length : s.n} foto</small></div><i>→</i></div></button>`).join('');
-  $$('.pstk').forEach(b => on(b, 'click', () => { const s = series[b.dataset.i]; openLight(s.imgs, 0, s.title); }));
+  const series = PHOTOS.map((s, si) => ({...s, imgs: (s.images.filter(Boolean).length || !DEMO && !RAW.photos[si].n ? s.images.filter(Boolean).map(u => ({html:`<img src="${esc(u)}" alt="" style="width:100%;height:100%;object-fit:cover">`, cap:s.title})) : Array.from({length:s.n}, (_, k) => ({html:art('photo', (s.pal + k) % 6), cap:`${s.title}`})))}));
+  if (ED) $('#pgrid').dataset.list = 'photos';
+  $('#pgrid').innerHTML = series.map((s, i) => `<${B} class="pstk" type="button" data-i="${i}" data-cursor="open"${IT(`photos.${i}`)}><div class="pstage">${[0,1,2].map(k => `<div class="ph">${s.images[k] ? `<img src="${esc(s.images[k])}" alt="" style="width:100%;height:100%;object-fit:cover">` : art('photo', (s.pal + k * 2) % 6)}</div>`).join('')}</div><div class="pinfo"><div><b>${T(`photos.${i}.title`, s.title)}</b><small>${s.imgs.length} foto</small></div><i>→</i></div>${ED ? `<div class="thumbs"${LS(`photos.${i}.images`)}>${s.images.map((u, k) => `<div class="th"${IT(`photos.${i}.images.${k}`)}${IM(`photos.${i}.images.${k}`)}><img src="${esc(u)}" alt=""></div>`).join('')}</div>` : ''}</${B}>`).join('');
+  $$('.pstk').forEach(b => on(b, 'click', () => { const s = series[b.dataset.i]; if (!ED && s.imgs.length) openLight(s.imgs, 0, s.title); }));
   const all = series.flatMap(s => s.imgs.slice(0, 4).map(im => ({...im})));
-  const strip = $('#pstrip');
+  const strip = $('#pstrip'); if (ED || !all.length) strip.hidden = true;
   strip.innerHTML = all.map((im, i) => `<div class="tile" data-i="${i}" style="width:${[150,260,150,200][i % 4]}px">${im.html}</div>`).join('');
   let down = false, sx = 0, sl = 0, moved = 0;
   on(strip, 'pointerdown', e => { down = true; sx = e.clientX; sl = strip.scrollLeft; moved = 0; strip.classList.add('drag'); });
@@ -1064,8 +1115,8 @@ let stopPlayer = () => {}; let openPlayer = () => {};
 
 /* ---------- contact ---------- */
 (function () {
-  $('#mailTxt').textContent = SITE.email;
-  [['#lnkIg','instagram'],['#lnkLi','linkedin'],['#lnkTh','threads']].forEach(([id, k]) => { const a = $(id); if (SITE[k]) { a.href = SITE[k]; a.target = '_blank'; a.rel = 'noopener'; } else a.hidden = true; });
+  $('#mailTxt').innerHTML = T('site.email', SITE.email);
+  [['#lnkIg','instagram'],['#lnkLi','linkedin'],['#lnkTh','threads']].forEach(([id, k]) => { const a = $(id); if (ED) a.dataset.set = 'links'; else if (SITE[k]) { a.href = SITE[k]; a.target = '_blank'; a.rel = 'noopener'; } else a.hidden = true; });
   on($('#mail'), 'click', () => { try { navigator.clipboard.writeText(SITE.email).then(() => say('Copied'), () => say(SITE.email)); } catch (e) { say(SITE.email); } });
 })();
 
@@ -1095,6 +1146,7 @@ let stopPlayer = () => {}; let openPlayer = () => {};
     io.observe(el);
   }));
 })();
+if (EDT) EDT.start({mode:MODE, raw:RAW, openCase, projects:PROJECTS, say});
 })();
 </script>
 </body>

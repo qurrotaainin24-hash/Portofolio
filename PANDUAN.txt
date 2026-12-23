@@ -1,58 +1,31 @@
 PANDUAN WEBSITE PORTFOLIO AININ
 ===============================
-Isi folder:
-  index.html          halaman website
-  content/site.json   semua isi website (diubah lewat formulir admin)
-  admin/              halaman formulir admin
-  img/                tempat foto (terisi otomatis saat upload lewat admin)
+Dua alamat:
+  Untuk publik : https://portofolioainin.netlify.app
+  Untuk kamu   : https://portofolioainin.netlify.app/admin/
 
-Pengaturan ini cukup SEKALI. Pakai laptop, jangan HP.
+CARA MENGEDIT (di alamat /admin/)
+  Teks      : klik tulisannya, ketik, tekan Enter.
+  Gambar    : klik kotaknya, pilih foto. Bisa juga seret foto dari folder.
+              Foto otomatis dikecilkan, tidak perlu dikompres dulu.
+  Tambah    : klik kotak putus-putus bertanda +
+  Hapus     : klik x         Geser urutan : klik panah kiri / kanan
+  Atur      : kategori, ukuran, project asal, link video
+  Case study: klik "Open case study", lalu edit di dalamnya
+  CV        : klik tombol Download CV
+  Sosmed    : klik tombol Instagram / LinkedIn / Threads
 
-LANGKAH 1 - Taruh di GitHub
-  1. Buat akun di github.com.
-  2. Klik New repository. Nama: Portofolio. Pilih Public. Klik Create.
-  3. Klik "uploading an existing file".
-  4. Ekstrak zip ini, buka folder hasilnya, lalu tarik SEMUA ISINYA
-     (index.html, admin, content, img, PANDUAN.txt) ke halaman itu.
-     index.html harus ada di halaman depan repo, bukan di dalam folder lain.
-  5. Klik Commit changes.
+  Urungkan    = batalkan perubahan terakhir
+  Lihat hasil = melihat drafmu seperti pengunjung
+  Terbitkan   = kirim ke website publik (tayang sekitar 1-2 menit)
 
-LANGKAH 2 - Sambungkan formulir ke repo kamu
-  SUDAH DIISI: qurrotaainin24-hash/Portofolio (branch main).
-  Ubah admin/config.yml hanya kalau nama akun atau repo berubah.
+  Draf tersimpan di browser laptop itu saja sampai kamu klik Terbitkan.
+  Jangan pakai mode Incognito untuk mengedit.
 
-LANGKAH 3 - Tayangkan di Netlify
-  1. Buat akun di netlify.com, masuk dengan GitHub.
-  2. Tambah project baru, pilih import dari GitHub, pilih repo Portofolio.
-  3. Build command dan publish directory biarkan kosong. Klik Deploy.
-  4. Kamu dapat link, misalnya nama-acak.netlify.app.
-     Namanya bisa diganti di pengaturan project.
-  Website sudah online di tahap ini.
-
-LANGKAH 4 - Aktifkan login admin
-  1. Di GitHub: foto profil > Settings > Developer settings > OAuth Apps
-     > New OAuth App (atau Register a new application).
-       Application name           : Admin Portfolio
-       Homepage URL               : link Netlify kamu
-       Authorization callback URL : https://api.netlify.com/auth/done
-  2. Klik Register. Catat Client ID, lalu buat Client Secret.
-     Client Secret itu rahasia. Tempel hanya di Netlify, jangan dikirim ke siapa pun.
-  3. Di Netlify: Project configuration > Access & security > OAuth
-     > Install provider > GitHub. Tempel Client ID dan Client Secret, simpan.
-
-LANGKAH 5 - Mengisi website
-  1. Buka  link-kamu.netlify.app/admin/  lalu Login with GitHub.
-  2. Pilih Konten website > Isi website.
-  3. Klik tanda panah kecil (>) di tiap bagian untuk membukanya.
-  4. Isi, lalu klik Publish > Publish now.
-  5. Tunggu sekitar 1-2 menit, lalu refresh website.
-
-TIPS
-  - Kompres foto dulu di squoosh.app (sekitar 300 KB per foto).
-  - Video penuh: taruh di YouTube atau Drive, tempel link-nya di formulir.
-  - Urutan item bisa diubah dengan menariknya.
-  - Di Works, "Dari project ke berapa": 0 = project pertama.
-    Kalau urutan project diubah, cek lagi angka ini.
-  - Hapus item contoh yang masih bertanda [kurung siku] sebelum link disebar.
-  - Kalau index.html dibuka langsung dari komputer (klik dua kali), yang tampil
-    isi contoh. Itu normal. Isi asli tampil setelah website online.
+LOGIN (dipasang sekali)
+  1. https://github.com/settings/developers > OAuth Apps > buat baru
+       Homepage URL              : https://portofolioainin.netlify.app
+       Callback URL/Redirect URI : https://api.netlify.com/auth/done
+  2. Salin Client ID dan Client Secret ke Netlify:
+     Project configuration > Access & security > OAuth > Install provider > GitHub
+  Client Secret itu rahasia. Tempel hanya di Netlify.
