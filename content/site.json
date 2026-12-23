@@ -1,0 +1,493 @@
+{
+  "site": {
+    "email": "[email kamu]",
+    "heroPhoto": "",
+    "cv": "",
+    "instagram": "",
+    "linkedin": "",
+    "threads": ""
+  },
+  "projects": [
+    {
+      "title": "[Nama Project Gemastik]",
+      "pitch": "UI/UX · Brand · Social",
+      "tags": [
+        "Brand",
+        "Social",
+        "UI/UX"
+      ],
+      "badge": "1st place · GEMASTIK XIX",
+      "kind": "ui",
+      "pal": 0,
+      "cover": "",
+      "case": {
+        "tagline": "[satu kalimat pitch]",
+        "role": "[Peran kamu]",
+        "timeline": "[Bulan – Bulan, Tahun]",
+        "tools": "Figma · [lainnya]",
+        "team": "[Nama tim]",
+        "objective": [
+          "[Tujuan pertama]",
+          "[Tujuan kedua]"
+        ],
+        "result": [
+          "[Hasil / dampak terukur]",
+          "[Hasil kedua]"
+        ],
+        "brainstorm": "[Apa yang dipelajari di tahap ini]",
+        "ideas": [
+          "[ide 1]",
+          "[ide 2]",
+          "[ide 3]",
+          "[ide 4]",
+          "[ide 5]",
+          "[ide 6]"
+        ],
+        "keywords": [
+          "[kata kunci 1]",
+          "[kata kunci 2]",
+          "[kata kunci 3]"
+        ],
+        "sketch": "[Apa yang berubah dari sketsa pertama]",
+        "explore": "[Versi mana yang ditolak dan kenapa]",
+        "versions": [
+          {
+            "why": "[alasan v1 tidak dipilih]"
+          },
+          {
+            "why": "[alasan v2 tidak dipilih]"
+          },
+          {
+            "why": "[alasan v3 dipilih]",
+            "chosen": true
+          }
+        ],
+        "decision": "[Pelajaran dari keputusan ini]",
+        "why": "[Alasan memilih arah ini]"
+      }
+    },
+    {
+      "title": "[Project 2]",
+      "pitch": "Branding · Print",
+      "tags": [
+        "Brand"
+      ],
+      "badge": "",
+      "kind": "brand",
+      "pal": 1,
+      "cover": ""
+    },
+    {
+      "title": "[Project 3]",
+      "pitch": "Social · Video",
+      "tags": [
+        "Social"
+      ],
+      "badge": "",
+      "kind": "social",
+      "pal": 3,
+      "cover": ""
+    },
+    {
+      "title": "[Project 4]",
+      "pitch": "UI/UX",
+      "tags": [
+        "UI/UX"
+      ],
+      "badge": "",
+      "kind": "ui",
+      "pal": 5,
+      "cover": ""
+    },
+    {
+      "title": "[Project 5]",
+      "pitch": "Branding · Social",
+      "tags": [
+        "Brand",
+        "Social"
+      ],
+      "badge": "",
+      "kind": "poster",
+      "pal": 2,
+      "cover": ""
+    }
+  ],
+  "works": [
+    {
+      "t": "[Judul karya]",
+      "cat": "uiux",
+      "r": "wide",
+      "kind": "ui",
+      "pal": 0,
+      "project": 0,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "branding",
+      "r": "sq",
+      "kind": "brand",
+      "pal": 1,
+      "project": 0,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "social",
+      "r": "tall",
+      "kind": "social",
+      "pal": 3,
+      "project": 0,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "print",
+      "r": "sq",
+      "kind": "poster",
+      "pal": 2,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "video",
+      "r": "sq",
+      "kind": "video",
+      "pal": 4,
+      "project": 2,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "branding",
+      "r": "wide",
+      "kind": "brand",
+      "pal": 5,
+      "project": 1,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "uiux",
+      "r": "sq",
+      "kind": "ui",
+      "pal": 3,
+      "project": 3,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "photo",
+      "r": "tall",
+      "kind": "photo",
+      "pal": 1,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "social",
+      "r": "sq",
+      "kind": "social",
+      "pal": 0,
+      "project": 2,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "print",
+      "r": "wide",
+      "kind": "poster",
+      "pal": 4,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "uiux",
+      "r": "sq",
+      "kind": "ui",
+      "pal": 2,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "photo",
+      "r": "sq",
+      "kind": "photo",
+      "pal": 5,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "video",
+      "r": "tall",
+      "kind": "video",
+      "pal": 0,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "branding",
+      "r": "sq",
+      "kind": "brand",
+      "pal": 3,
+      "project": 4,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "social",
+      "r": "sq",
+      "kind": "social",
+      "pal": 2,
+      "project": 4,
+      "cover": ""
+    },
+    {
+      "t": "[Judul karya]",
+      "cat": "print",
+      "r": "sq",
+      "kind": "poster",
+      "pal": 1,
+      "cover": ""
+    }
+  ],
+  "videos": [
+    {
+      "t": "[Judul reel]",
+      "type": "Reels 9:16",
+      "slot": 1,
+      "kind": "video",
+      "pal": 0,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Judul video promo]",
+      "type": "Promo 16:9",
+      "slot": 2,
+      "kind": "video",
+      "pal": 3,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Judul reel]",
+      "type": "Reels 9:16",
+      "slot": 3,
+      "kind": "video",
+      "pal": 1,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Motion logo]",
+      "type": "Motion",
+      "slot": 4,
+      "kind": "video",
+      "pal": 2,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Motion title]",
+      "type": "Motion",
+      "slot": 5,
+      "kind": "video",
+      "pal": 5,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Judul video] · Promo",
+      "type": "Promo",
+      "slot": 6,
+      "kind": "video",
+      "pal": 4,
+      "preview": "",
+      "link": ""
+    },
+    {
+      "t": "[Judul video] · Motion",
+      "type": "Motion",
+      "slot": 7,
+      "kind": "video",
+      "pal": 0,
+      "preview": "",
+      "link": ""
+    }
+  ],
+  "photos": [
+    {
+      "title": "Series 01 · [Judul]",
+      "n": 12,
+      "pal": 0,
+      "images": []
+    },
+    {
+      "title": "Series 02 · [Judul]",
+      "n": 8,
+      "pal": 1,
+      "images": []
+    },
+    {
+      "title": "Series 03 · [Judul]",
+      "n": 10,
+      "pal": 3,
+      "images": []
+    }
+  ],
+  "experience": [
+    {
+      "when": "[2025 – Sekarang]",
+      "role": "[Peran / Posisi]",
+      "org": "[Perusahaan / Organisasi]",
+      "tag": "Internship",
+      "bg": "lilac",
+      "position": "[Jabatan, mis. UI/UX Design Intern]",
+      "keys": [
+        "[keyword 1]",
+        "[keyword 2]",
+        "[keyword 3]"
+      ],
+      "desc": "[Apa yang kamu kerjakan + hasil yang terukur.]",
+      "kind": "ui",
+      "pal": 0,
+      "photos": []
+    },
+    {
+      "when": "[2024 – 2025]",
+      "role": "[Peran / Posisi]",
+      "org": "[Klien / Organisasi]",
+      "tag": "Freelance",
+      "bg": "mint",
+      "position": "[Jabatan, mis. Brand Designer]",
+      "keys": [
+        "[keyword 1]",
+        "[keyword 2]",
+        "[keyword 3]"
+      ],
+      "desc": "[Apa yang kamu kerjakan + hasil yang terukur.]",
+      "kind": "brand",
+      "pal": 1,
+      "photos": []
+    },
+    {
+      "when": "[2023 – 2024]",
+      "role": "[Peran / Posisi]",
+      "org": "[Himpunan / Organisasi kampus]",
+      "tag": "Organization",
+      "bg": "soft",
+      "position": "[Jabatan, mis. Staff Divisi Kreatif]",
+      "keys": [
+        "[keyword 1]",
+        "[keyword 2]",
+        "[keyword 3]"
+      ],
+      "desc": "[Apa yang kamu kerjakan + hasil yang terukur.]",
+      "kind": "poster",
+      "pal": 3,
+      "photos": []
+    },
+    {
+      "when": "[Tahun]",
+      "role": "[Kepanitiaan / Proyek lain]",
+      "org": "[Nama acara]",
+      "tag": "Committee",
+      "bg": "soft",
+      "position": "[Jabatan, mis. Koordinator Dokumentasi]",
+      "keys": [
+        "[keyword 1]",
+        "[keyword 2]",
+        "[keyword 3]"
+      ],
+      "desc": "[Apa yang kamu kerjakan + hasil yang terukur.]",
+      "kind": "social",
+      "pal": 5,
+      "photos": []
+    },
+    {
+      "when": "[Tahun]",
+      "role": "[Nama sertifikasi / pelatihan]",
+      "org": "[Lembaga penerbit]",
+      "tag": "Certification",
+      "bg": "mint",
+      "position": "[Nama program / jabatan]",
+      "keys": [
+        "[keyword 1]",
+        "[keyword 2]"
+      ],
+      "desc": "[Apa yang dipelajari atau dibuktikan.]",
+      "kind": "poster",
+      "pal": 2,
+      "photos": []
+    }
+  ],
+  "brands": [
+    {
+      "name": "[logo 1]"
+    },
+    {
+      "name": "[logo 2]"
+    },
+    {
+      "name": "[logo 3]"
+    },
+    {
+      "name": "[logo 4]"
+    },
+    {
+      "name": "[logo 5]"
+    },
+    {
+      "name": "[logo 6]"
+    },
+    {
+      "name": "[logo 7]"
+    },
+    {
+      "name": "[logo 8]"
+    }
+  ],
+  "text": {
+    "intro": "I design interfaces, brands, and stories. [1–2 kalimat perkenalanmu.]",
+    "based": "Surabaya, Indonesia",
+    "study": "Visual Communication Design, ITS",
+    "focus": "UI/UX · Branding · Graphic Design",
+    "open": "[Magang · Kolaborasi · Freelance]",
+    "brandsNote": ""
+  },
+  "achievements": {
+    "year": "[TAHUN]",
+    "big": "1st Place",
+    "title": "Gold Medal, UI/UX Design · GEMASTIK XIX",
+    "desc": "[Apa yang dirancang dan masalah yang dipecahkan.]",
+    "others": [
+      {
+        "title": "Bank Indonesia Scholarship",
+        "sub": "GenBI ITS · [tahun]"
+      },
+      {
+        "title": "[Prestasi lain]",
+        "sub": "[Penyelenggara · tahun]"
+      }
+    ]
+  },
+  "education": [
+    {
+      "school": "Institut Teknologi Sepuluh Nopember (ITS)",
+      "major": "Visual Communication Design",
+      "detail": "[2023 – Sekarang]"
+    }
+  ],
+  "skills": [
+    "UI/UX Design",
+    "Branding",
+    "Graphic Design",
+    "Social Media"
+  ],
+  "tools": [
+    "Figma",
+    "[Tools Adobe]",
+    "[Tools video]"
+  ]
+}

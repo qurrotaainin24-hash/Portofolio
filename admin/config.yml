@@ -1,0 +1,584 @@
+# Ganti nilai repo di bawah kalau nama akun atau repo berubah
+backend:
+  name: github
+  repo: qurrotaainin24-hash/Portofolio
+  branch: main
+media_folder: img
+public_folder: /img
+collections:
+- name: konten
+  label: Konten website
+  editor:
+    preview: false
+  files:
+  - name: site
+    label: Isi website
+    file: content/site.json
+    fields:
+    - label: Kontak & link
+      name: site
+      widget: object
+      collapsed: true
+      required: false
+      fields:
+      - label: Email
+        name: email
+        widget: string
+        required: false
+      - label: Foto kamu (PNG transparan)
+        name: heroPhoto
+        widget: image
+        required: false
+      - label: File CV (PDF)
+        name: cv
+        widget: file
+        required: false
+      - label: Link Instagram
+        name: instagram
+        widget: string
+        required: false
+      - label: Link LinkedIn
+        name: linkedin
+        widget: string
+        required: false
+      - label: Link Threads
+        name: threads
+        widget: string
+        required: false
+    - label: Teks perkenalan
+      name: text
+      widget: object
+      collapsed: true
+      required: false
+      fields:
+      - label: Perkenalan di hero
+        name: intro
+        widget: text
+        required: false
+      - label: Based in
+        name: based
+        widget: string
+        required: false
+      - label: Studying
+        name: study
+        widget: string
+        required: false
+      - label: Focus
+        name: focus
+        widget: string
+        required: false
+      - label: Open to
+        name: open
+        widget: string
+        required: false
+      - label: Catatan kecil di strip brand
+        name: brandsNote
+        widget: string
+        required: false
+    - label: Brand & organisasi
+      name: brands
+      widget: list
+      required: false
+      summary: '{{fields.name}}'
+      fields:
+      - label: Nama
+        name: name
+        widget: string
+        required: false
+      collapsed: true
+    - label: Pengalaman
+      name: experience
+      widget: list
+      required: false
+      summary: '{{fields.role}} - {{fields.org}}'
+      fields:
+      - label: Periode
+        name: when
+        widget: string
+        required: false
+      - label: Peran / nama kegiatan
+        name: role
+        widget: string
+        required: false
+      - label: Organisasi / perusahaan
+        name: org
+        widget: string
+        required: false
+      - label: Kategori
+        name: tag
+        widget: select
+        options:
+        - Internship
+        - Freelance
+        - Organization
+        - Committee
+        - Certification
+        - Volunteer
+      - label: Jabatan
+        name: position
+        widget: string
+        required: false
+      - label: Keyword
+        name: keys
+        widget: list
+        required: false
+        field:
+          label: Isi
+          name: isi
+          widget: string
+          required: false
+      - label: Deskripsi singkat
+        name: desc
+        widget: text
+        required: false
+      - label: Foto kegiatan (maks 3)
+        name: photos
+        widget: list
+        required: false
+        max: 3
+        field:
+          label: Foto
+          name: foto
+          widget: image
+          required: false
+      - label: Warna kartu
+        name: bg
+        widget: select
+        options:
+        - lilac
+        - mint
+        - soft
+        default: soft
+      - label: Gambar sementara (kalau belum ada foto)
+        name: kind
+        widget: select
+        options:
+        - ui
+        - poster
+        - photo
+        - brand
+        - social
+        - video
+        default: ui
+      - label: Warna gambar sementara (0-5)
+        name: pal
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+        required: false
+      collapsed: true
+    - label: Prestasi
+      name: achievements
+      widget: object
+      collapsed: true
+      required: false
+      fields:
+      - label: Tahun
+        name: year
+        widget: string
+        required: false
+      - label: Tulisan besar
+        name: big
+        widget: string
+        required: false
+      - label: Nama prestasi
+        name: title
+        widget: string
+        required: false
+      - label: Cerita singkat
+        name: desc
+        widget: text
+        required: false
+      - label: Prestasi lain
+        name: others
+        widget: list
+        required: false
+        summary: '{{fields.title}}'
+        fields:
+        - label: Nama
+          name: title
+          widget: string
+          required: false
+        - label: Penyelenggara dan tahun
+          name: sub
+          widget: string
+          required: false
+        collapsed: true
+    - label: Pendidikan
+      name: education
+      widget: list
+      required: false
+      summary: '{{fields.school}}'
+      fields:
+      - label: Kampus / sekolah
+        name: school
+        widget: string
+        required: false
+      - label: Jurusan
+        name: major
+        widget: string
+        required: false
+      - label: Tahun, IPK, dll
+        name: detail
+        widget: string
+        required: false
+      collapsed: true
+    - label: Skills
+      name: skills
+      widget: list
+      required: false
+      field:
+        label: Isi
+        name: isi
+        widget: string
+        required: false
+    - label: Tools
+      name: tools
+      widget: list
+      required: false
+      field:
+        label: Isi
+        name: isi
+        widget: string
+        required: false
+    - label: Projects
+      name: projects
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - label: Judul project
+        name: title
+        widget: string
+        required: false
+      - label: Kategori singkat
+        name: pitch
+        widget: string
+        required: false
+      - label: Isi project
+        name: tags
+        widget: select
+        options:
+        - Brand
+        - Social
+        - UI/UX
+        multiple: true
+        required: false
+      - label: Label penghargaan
+        name: badge
+        widget: string
+        required: false
+      - label: Cover
+        name: cover
+        widget: image
+        required: false
+      - label: Gambar sementara (kalau belum ada foto)
+        name: kind
+        widget: select
+        options:
+        - ui
+        - poster
+        - photo
+        - brand
+        - social
+        - video
+        default: ui
+      - label: Warna gambar sementara (0-5)
+        name: pal
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+        required: false
+      - label: Isi case study & proses
+        name: case
+        widget: object
+        collapsed: true
+        required: false
+        fields:
+        - label: Satu kalimat pitch
+          name: tagline
+          widget: string
+          required: false
+        - label: Peran kamu
+          name: role
+          widget: string
+          required: false
+        - label: Timeline
+          name: timeline
+          widget: string
+          required: false
+        - label: Tools
+          name: tools
+          widget: string
+          required: false
+        - label: Tim
+          name: team
+          widget: string
+          required: false
+        - label: Tujuan
+          name: objective
+          widget: list
+          required: false
+          field:
+            label: Isi
+            name: isi
+            widget: string
+            required: false
+        - label: Hasil
+          name: result
+          widget: list
+          required: false
+          field:
+            label: Isi
+            name: isi
+            widget: string
+            required: false
+        - label: 'Brainstorm: apa yang dipelajari'
+          name: brainstorm
+          widget: text
+          required: false
+        - label: Sticky notes ide (maks 6)
+          name: ideas
+          widget: list
+          required: false
+          max: 6
+          field:
+            label: Isi
+            name: isi
+            widget: string
+            required: false
+        - label: Kata kunci
+          name: keywords
+          widget: list
+          required: false
+          field:
+            label: Isi
+            name: isi
+            widget: string
+            required: false
+        - label: 'Sketch: apa yang berubah'
+          name: sketch
+          widget: text
+          required: false
+        - label: Foto sketsa
+          name: sketchImg
+          widget: image
+          required: false
+        - label: Gambar hasil akhir (untuk slider)
+          name: finalImg
+          widget: image
+          required: false
+        - label: 'Explore: penjelasan singkat'
+          name: explore
+          widget: text
+          required: false
+        - label: Versi desain (maks 3)
+          name: versions
+          widget: list
+          required: false
+          max: 3
+          fields:
+          - label: Gambar
+            name: img
+            widget: image
+            required: false
+          - label: Alasan dipilih / tidak
+            name: why
+            widget: text
+            required: false
+          - label: Ini yang dipilih
+            name: chosen
+            widget: boolean
+            default: false
+            required: false
+          collapsed: true
+        - label: 'Decision: pelajaran'
+          name: decision
+          widget: text
+          required: false
+        - label: Kenapa arah ini
+          name: why
+          widget: text
+          required: false
+        - label: Gambar Brand guidelines
+          name: brandImgs
+          widget: list
+          required: false
+          field:
+            label: Foto
+            name: foto
+            widget: image
+            required: false
+        - label: Gambar Social media
+          name: socialImgs
+          widget: list
+          required: false
+          field:
+            label: Foto
+            name: foto
+            widget: image
+            required: false
+        - label: Gambar UI/UX
+          name: uiImgs
+          widget: list
+          required: false
+          field:
+            label: Foto
+            name: foto
+            widget: image
+            required: false
+      collapsed: true
+    - label: Works (karya per kategori)
+      name: works
+      widget: list
+      required: false
+      summary: '{{fields.t}} - {{fields.cat}}'
+      fields:
+      - label: Judul karya
+        name: t
+        widget: string
+        required: false
+      - label: Kategori
+        name: cat
+        widget: select
+        options:
+        - label: Branding
+          value: branding
+        - label: UI/UX
+          value: uiux
+        - label: Social
+          value: social
+        - label: Video
+          value: video
+        - label: Photo
+          value: photo
+        - label: Print
+          value: print
+      - label: Gambar
+        name: cover
+        widget: image
+        required: false
+      - label: Ukuran
+        name: r
+        widget: select
+        options:
+        - label: Kotak
+          value: sq
+        - label: Tinggi
+          value: tall
+        - label: Lebar
+          value: wide
+        default: sq
+      - label: Dari project ke berapa
+        name: project
+        widget: number
+        value_type: int
+        min: 0
+        required: false
+        hint: 0 = project pertama, 1 = kedua. Kosongkan kalau karya lepas.
+      - label: Gambar sementara (kalau belum ada foto)
+        name: kind
+        widget: select
+        options:
+        - ui
+        - poster
+        - photo
+        - brand
+        - social
+        - video
+        default: ui
+      - label: Warna gambar sementara (0-5)
+        name: pal
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+        required: false
+      collapsed: true
+    - label: Video
+      name: videos
+      widget: list
+      required: false
+      summary: '{{fields.t}}'
+      fields:
+      - label: Judul
+        name: t
+        widget: string
+        required: false
+      - label: Jenis
+        name: type
+        widget: string
+        required: false
+        hint: Reels 9:16, Promo 16:9, Motion
+      - label: Posisi di grid (1-7)
+        name: slot
+        widget: number
+        value_type: int
+        min: 1
+        max: 7
+        required: false
+      - label: Thumbnail
+        name: cover
+        widget: image
+        required: false
+      - label: Pratinjau pendek (.mp4 kecil)
+        name: preview
+        widget: file
+        required: false
+      - label: Link video penuh (YouTube / Drive)
+        name: link
+        widget: string
+        required: false
+      - label: Gambar sementara (kalau belum ada foto)
+        name: kind
+        widget: select
+        options:
+        - ui
+        - poster
+        - photo
+        - brand
+        - social
+        - video
+        default: ui
+      - label: Warna gambar sementara (0-5)
+        name: pal
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+        required: false
+      collapsed: true
+    - label: Photography
+      name: photos
+      widget: list
+      required: false
+      summary: '{{fields.title}}'
+      fields:
+      - label: Judul seri
+        name: title
+        widget: string
+        required: false
+      - label: Foto
+        name: images
+        widget: list
+        required: false
+        field:
+          label: Foto
+          name: foto
+          widget: image
+          required: false
+      - label: Warna gambar sementara (0-5)
+        name: pal
+        widget: number
+        value_type: int
+        min: 0
+        max: 5
+        default: 0
+        required: false
+      collapsed: true
